@@ -1,4 +1,4 @@
-mod kurapika;
+pub mod kurapika;
 
 // use include_dir::{Dir, include_dir};
 // use serde::Deserialize;
