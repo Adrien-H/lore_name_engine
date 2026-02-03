@@ -1,5 +1,7 @@
 mod models;
 
+pub fn generate(min_len: u32, max_len: u32, iterations: u32)
+
 pub fn add(left: u64, right: u64) -> u64 {
     left + right
 }
